@@ -5,7 +5,7 @@ A Claude Skill that turns a scattered morning ("what's actually on my plate toda
 
 ## Why this exists
 
-Most "what do I have today" answers from an AI assistant just list calendar events and maybe unread emails. That's not actually useful — it doesn't tell you what's already handled, what's genuinely urgent versus just present, or what to do in the gaps between meetings. This skill is built to answer the real question: *given everything on my plate, what should I actually do, in what order, starting right now.*
+Most "what do I have today" answers from an AI assistant just list calendar events and maybe unread emails. That's not actually useful, because it doesn't tell you what's already handled, what's genuinely urgent versus just present, or what to do in the gaps between meetings. This skill is built to answer the real question: *given everything on my plate, what should I actually do, in what order, starting right now.*
 
 ## How it works
 
@@ -34,7 +34,7 @@ Rather than showing "your calendar" and "your tasks" as two disconnected lists, 
 After the full task list is built, the skill picks exactly one task — the one the user is most likely avoiding — and gives it special treatment.
 
 **The logic:**
-- If anything has a hard deadline within 24 hours and isn't done yet, *that* is automatically the frog. Urgency overrides everything else — this isn't really about avoidance at that point, it's about not missing something time-critical.
+- If anything has a hard deadline within 24 hours and isn't done yet, *that* is automatically the frog. Urgency overrides everything else. This isn't really about avoidance at that point, it's about not missing something time-critical.
 - Absent a hard deadline, the skill looks for avoidance signals instead: something mentioned more than once without resolution, something overdue or deferred from a previous day, something high-stakes with no action taken yet, or something tedious and easy to keep pushing off.
 
 **Why it matters:** naming the avoided task isn't enough on its own — most people already know which task they're avoiding, and just naming it can add pressure without reducing friction. So the skill also generates a fully scripted first five minutes: 3–5 concrete physical steps (open this specific link, read this specific section, start typing), including a decision point if the next step depends on something. The goal is that there's no decision left to make after clicking the first link — that's usually where avoidance actually starts.
